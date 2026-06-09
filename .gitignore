@@ -1,0 +1,9 @@
+# OS / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# arquivos temporários / verificação
+_*.mjs
+*.log
+*.tmp
